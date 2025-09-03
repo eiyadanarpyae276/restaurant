@@ -1,0 +1,12 @@
+export {default as Login} from "./Login.jsx";
+export {default as Signup} from "./Signup.jsx";
+export {default as Home} from "./Home.jsx";
+export {default as Dashboard} from "./Dashboard.jsx";
+export {default as Menu} from "./Menu.jsx";
+export {default as Sale} from "./Sale.jsx";
+export {default as Orders} from "./Orders.jsx";
+export {default as Tables} from "./Tables.jsx";
+export {default as Help} from "./Help.jsx";
+export {default as User} from "./User.jsx";
+export {default as Report} from "./Report.jsx";
+export {default as Setting} from "./Setting.jsx";

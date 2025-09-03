@@ -1,0 +1,22 @@
+import React, { useState } from 'react';
+import { useSelector } from 'react-redux';
+import { formatDate, formatTime, getAvatarName } from '../../utils';
+
+function CustomerInfo() {
+  const [dateTime, setDateTime] = useState(new Date());
+  const customerData = useSelector(state => state.customer);
+
+  return (
+    <div className="flex items-center justify-between px-4 py-3">
+      <div className="flex flex-col items-start">
+        <h1 className="text-md text-gray-600 font-semibold tracking-wide">{customerData.customerName || "Customer Name"}</h1>
+        <p className="text-xs text-gray-500 font-medium mt-1">#{customerData.orderId || "N/A"} / Dine in</p>
+        <p className="text-xs text-gray-500 font-medium mt-2">{formatDate(dateTime)}, {formatTime(dateTime)}</p>
+      </div>
+
+      <button className="bg-lime-500 p-3 text-xl font-bold rounded-lg">{getAvatarName(customerData.customerName) || "CN"}</button>
+    </div>
+  )
+}
+
+export default CustomerInfo
